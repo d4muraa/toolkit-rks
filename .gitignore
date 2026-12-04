@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+# hasil program, dibuat ulang tiap run
+valid.txt
+baseline-*
+ports.txt
