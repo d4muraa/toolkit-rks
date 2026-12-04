@@ -36,15 +36,6 @@ def hash_berkas(nama_berkas):
         return hashlib.sha256(f.read()).hexdigest()
 
 
-# Buat ports.txt contoh (isi seperti contoh di soal)
-with open("ports.txt", "w") as f:
-    f.write("22\n")
-    f.write("80\n")
-    f.write("http\n")
-    f.write("443\n")
-    f.write("70000\n")
-    f.write("3389\n")
-
 ports_valid, ports_dilewati = muat_ports("ports.txt")
 
 while True:
